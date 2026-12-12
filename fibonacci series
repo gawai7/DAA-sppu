@@ -3,7 +3,7 @@ print("-------------------------")
  
 n = int(input("Enter the number of terms: ")) 
  
-# Non-Recursive Method 
+# Non-Recursive Method )
 a, b = 0, 1 
 print("\nNon-Recursive Fibonacci Series:") 
 for i in range(n): 
