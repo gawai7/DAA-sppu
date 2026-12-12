@@ -1,0 +1,31 @@
+print("FIBONACCI NUMBER PROGRAM") 
+print("-------------------------") 
+ 
+n = int(input("Enter the number of terms: ")) 
+ 
+# Non-Recursive Method 
+a, b = 0, 1 
+print("\nNon-Recursive Fibonacci Series:") 
+for i in range(n): 
+ print(a, end=" ") 
+ a, b = b, a + b 
+ 
+# Recursive Method 
+def fibonacci(n): 
+ if n <= 1: 
+ return n 
+ return fibonacci(n-1) + fibonacci(n-2) 
+ 
+print("\n\nRecursive Fibonacci Series:") 
+for i in range(n): 
+ print(fibonacci(i), end=" ") 
+ 
+# Complexity Analysis 
+print("\n\nComplexity Analysis:") 
+print("Non-Recursive Time Complexity: O(n)") 
+print("Non-Recursive Space Complexity: O(1)") 
+print("Recursive Time Complexity: O(2^n)") 
+print("Recursive Space Complexity: O(n)") 
+ 
+
+ 
